@@ -1,8 +1,16 @@
 # Myntra Review Scraper Project
 
 ## Project Detail/Summary
+<img width="1914" height="926" alt="Screenshot 2025-12-03 192505" src="https://github.com/user-attachments/assets/77597682-97f4-4f30-939f-efb0ad535cf9" />
+<img width="1919" height="914" alt="Screenshot 2025-12-03 192539" src="https://github.com/user-attachments/assets/9411eba2-f85a-43fe-a342-f7388a91dad6" />
+<img width="1919" height="923" alt="Screenshot 2025-12-03 192637" src="https://github.com/user-attachments/assets/2f531ce6-0049-4d5c-a8c6-5313354cb4ab" />
+<img width="1912" height="922" alt="Screenshot 2025-12-03 192648" src="https://github.com/user-attachments/assets/6cabde02-2c5d-4a05-aeec-2b5f50a6e353" />
+<img width="1910" height="922" alt="Screenshot 2025-12-03 192704" src="https://github.com/user-attachments/assets/f70618d1-b495-44ed-a368-c492571d8b60" />
+<img width="1919" height="922" alt="Screenshot 2025-12-03 192715" src="https://github.com/user-attachments/assets/340f225d-5419-4222-97d4-5dba6592a778" />
 
-This project is a Myntra review scraper that allows users to extract and analyze customer reviews from the Myntra website. The scraper collects valuable information, such as product ratings, reviews, and user feedback, providing insights into customer sentiments and preferences.
+This pr![Uploading Screenshot 2025-12-03 192637.png…]()
+oject is a Myntra re![Uploading Screenshot 2025-12-03 192505.png…]()
+view scraper that allows users to extract and analyze customer reviews from the Myntra website. The scraper collects valuable information, such as product ratings, reviews, and user feedback, providing insights into customer sentiments and preferences.
 
 ## How to Setup Locally
 
