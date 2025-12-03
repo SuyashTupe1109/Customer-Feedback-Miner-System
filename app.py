@@ -9,15 +9,14 @@ st.set_page_config(
 
 )
 
-st.title("Myntra Review Scrapper")
+st.title("Customer Feedback Miner")
 st.session_state["data"] = False
 
 
 
 
-
 def form_input():
-    product = st.text_input("Search Products")
+    product = st.text_input(" Name of product want to analyze ")
     st.session_state[SESSION_PRODUCT_KEY] = product
     no_of_products = st.number_input("No of products to search",
                                      step=1,

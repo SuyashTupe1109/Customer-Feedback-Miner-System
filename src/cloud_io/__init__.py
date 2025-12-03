@@ -10,9 +10,7 @@ class MongoIO:
 
     def __init__(self):
         if MongoIO.mongo_ins is None:
-            mongo_db_url = os.getenv(MONGODB_URL_KEY)
-            if mongo_db_url is None:
-                raise Exception(f"Environment key: {MONGODB_URL_KEY} is not set.")
+            mongo_db_url = "mongodb+srv://suyashtupe:T%40suyash2003@cluster0.6tgfj5x.mongodb.net/"
             MongoIO.mongo_ins = mongo(client_url=mongo_db_url,
                                       database_name=MONGO_DATABASE_NAME)
         self.mongo_ins = MongoIO.mongo_ins
