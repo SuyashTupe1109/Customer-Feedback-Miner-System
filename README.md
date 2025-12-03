@@ -26,7 +26,6 @@ Offer downloadable insights for business usage.
 
 The project is built on a robust Python ecosystem, utilizing specialized libraries for each stage of the data pipeline.
 
-### Core Stack
 
 | Layer | Tools | Purpose |
 | :--- | :--- | :--- |
@@ -44,7 +43,8 @@ The project is built on a robust Python ecosystem, utilizing specialized librari
 
 The system follows a sequential, multi-stage data processing pipeline:
 
-<img width="233" height="570" alt="image" src="https://github.com/user-attachments/assets/af2fb7f8-604b-4e66-8a8c-8bb560f6711c" />
+<img width="1024" height="1536" alt="ChatGPT Image Dec 3, 2025, 10_39_36 PM" src="https://github.com/user-attachments/assets/e0526a69-b989-4b84-8ef7-058c46fadee3" />
+
 
 ---
 
