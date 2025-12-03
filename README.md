@@ -1,6 +1,6 @@
-# Myntra Review Scraper Project
+# Customer Feedback Miner
 
-## Project Detail/Summary
+## Project Overview
 <img width="1914" height="926" alt="Screenshot 2025-12-03 192505" src="https://github.com/user-attachments/assets/77597682-97f4-4f30-939f-efb0ad535cf9" />
 <img width="1919" height="914" alt="Screenshot 2025-12-03 192539" src="https://github.com/user-attachments/assets/9411eba2-f85a-43fe-a342-f7388a91dad6" />
 <img width="1919" height="923" alt="Screenshot 2025-12-03 192637" src="https://github.com/user-attachments/assets/2f531ce6-0049-4d5c-a8c6-5313354cb4ab" />
